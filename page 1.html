@@ -1,0 +1,118 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sports Lover</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="head-left">
+      <img src="logo.jpg" alt="logo">
+      <button>Products</button>
+    </div>
+    <div class="head-right">
+      <a href="#home">Nexus</a>
+      <a href="#vault">Vault</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#live">Live</a>
+      <a href="#contact">Contact</a>
+      <button class="btnlogin-pop">Login</button>
+    </div>
+  </header>
+
+  <!-- Sections -->
+  <section id="home" class="hero-section">
+    <h2>Sports Lovers</h2>
+    <p>Welcome to Sports Lover, the ultimate destination for every sports fan. Our mission is to bring the excitement, energy, and passion of sports directly to you. Whether it’s football, cricket, basketball, tennis, or any other game, Sports Lover is here to keep you connected with the world of sports.</p>
+  </section>
+
+  <section id="vault" class="info-section">
+    <h2>Vault</h2>
+    <p>Vault section ka content yahan dalna hai.</p>
+  </section>
+
+  <section id="about" class="about-section">
+    <h2>About Us</h2>
+    <p>Yahan tum apni about description likh sakte ho.</p>
+  </section>
+
+  <section id="services" class="info-section">
+    <h2>Services</h2>
+    <p>Yahan tum Minecraft ya apni videos ki services ka zikr kar sakte ho.</p>
+  </section>
+
+  <!-- ✅ Live Section -->
+  <section id="live" class="live-section">
+    <h2 style="text-align:center; color:#162938; margin-bottom:20px;">
+      🏏 Live Match Stream
+    </h2>
+    <div style="display:flex; justify-content:center;">
+      <iframe width="800" height="450"
+        src="https://www.youtube.com/embed/x2OCVkdFquQ?autoplay=1"
+        frameborder="0"
+        allow="autoplay; encrypted-media"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <h2>Contact</h2>
+    <p>Yahan contact details dalna hai.</p>
+  </section>
+
+  <!-- Login Card -->
+  <div class="wrapper">
+    <span class="icon-close"><ion-icon name="close-outline"></ion-icon></span>
+    <div class="form-box login">
+      <h2>Login</h2>
+      <form>
+        <div class="input-box">
+          <span class="icon"><ion-icon name="mail-outline"></ion-icon></span>
+          <input type="email" required>
+          <label>Email</label>
+        </div>
+        <div class="input-box">
+          <span class="icon"><ion-icon name="lock-closed-outline"></ion-icon></span>
+          <input type="password" required>
+          <label>Password</label>
+        </div>
+        <div class="remember-forget">
+          <label><input type="checkbox"> Remember me</label>
+          <a href="#">Forget Password?</a>
+        </div>
+        <button type="submit" class="btn">Login</button>
+        <div class="login-register">
+          <p>Don't have an account? <a href="#">Register</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Chatbot Button -->
+  <button id="chatBtn">💬</button>
+
+  <!-- Chatbot Window -->
+  <div id="chatWindow">
+    <div id="chatHeader">
+      AI Sports Chatbot 
+      <span id="closeBtn" style="cursor:pointer;">✖</span>
+    </div>
+    <div id="chatMessages"></div>
+    <div id="chatInputArea">
+      <input type="text" id="userInput" placeholder="Type your message...">
+      <buton id="sendBtn">Send</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
