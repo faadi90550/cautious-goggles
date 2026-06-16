@@ -20,18 +20,3 @@ window.addEventListener('DOMContentLoaded', () => {
     alert('Next button clicked!');
   });
 });
-// Elements
-const wrapper = document.querySelector(".wrapper");
-const loginBtn = document.querySelector(".btnlogin-pop");
-const closeBtn = document.querySelector(".icon-close");
-
-// Open login card
-loginBtn.addEventListener("click", () => {
-  wrapper.classList.add("active");
-});
-
-// Close login card
-closeBtn.addEventListener("click", () => {
-  wrapper.classList.remove("active");
-});
-
